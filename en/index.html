@@ -29,6 +29,7 @@
 <header class="nav">
   <div class="wrap">
     <a href="#demo" class="logo" aria-label="Peak11"></a>
+    <span class="tag">Voice First Interfaces</span>
     <nav aria-label="Sections">
       <a href="#demo">Demo</a>
       <a href="#why-now">Why now</a>
@@ -43,9 +44,8 @@
 <section class="hero dark band" id="demo">
   <div class="wrap">
     <div>
-      <p class="kick">Voice First Interfaces · VUI</p>
       <h1>Why click when you can just ask?</h1>
-      <p class="lead">Customers say what they need. An AI agent shows matching options on screen and, once they confirm, completes the purchase. We help brands design that journey, starting with a workshop with your team.</p>
+      <p class="lead">Customers say what they need. A personal AI advisor shows matching options on screen and, once they confirm, completes the purchase. We help brands design that journey, starting with a workshop with your team.</p>
       <div class="cta-row">
         <a class="btn" href="#contact">Book VUI workshops</a>
         <a class="btn ghost" href="#how-it-works">How it works</a>
@@ -88,7 +88,6 @@
   <div class="wrap">
     <div class="head">
       <div>
-        <p class="kick">Why now</p>
         <h2>Apps keep multiplying. Customer attention doesn’t.</h2>
       </div>
       <p class="lead">The biggest tech players are moving the interface from the screen to conversation, and voice technology is ready to work with customers live.</p>
@@ -97,29 +96,40 @@
       <div class="stat">
         <strong>over 1/3</strong>
         <p>of US homes already have a voice assistant in a smart speaker.</p>
-        <p class="src">TechCrunch, Jan 1, 2026, citing Technavio</p>
+        <p class="src"><a href="https://techcrunch.com/2026/01/01/openai-bets-big-on-audio-as-silicon-valley-declares-war-on-screens/">TechCrunch, Jan 1, 2026</a>, citing Technavio</p>
       </div>
       <div class="stat">
         <strong>$6.5B</strong>
         <p>paid by OpenAI for io, Jony Ive’s company. OpenAI is preparing a personal audio-first device.</p>
-        <p class="src">TechCrunch, Jan 1, 2026</p>
+        <p class="src"><a href="https://techcrunch.com/2026/01/01/openai-bets-big-on-audio-as-silicon-valley-declares-war-on-screens/">TechCrunch, Jan 1, 2026</a></p>
       </div>
       <div class="stat">
         <strong>75 ms</strong>
         <p>speech synthesis latency in Eleven Flash, a model built for live conversation.</p>
-        <p class="src">elevenlabs.io</p>
+        <p class="src"><a href="https://elevenlabs.io/">elevenlabs.io</a></p>
       </div>
       <div class="stat">
         <strong>90+</strong>
         <p>languages supported by ElevenAgents voice agents.</p>
-        <p class="src">elevenlabs.io</p>
+        <p class="src"><a href="https://elevenlabs.io/">elevenlabs.io</a></p>
       </div>
     </div>
-    <div class="pl">
-      <h3>Already underway in Poland</h3>
-      <div>
-        <p>In June 2026, LOT Polish Airlines announced a partnership with ElevenLabs, the company founded by Mati Staniszewski and Piotr Dąbkowski. ElevenAgents voice agents will handle inbound calls: flight information, booking changes and ticket questions. When needed, they hand the conversation to a human agent with full context.</p>
-        <p class="src"><a href="https://elevenlabs.io/blog/lot-polish-airlines-announcement">ElevenLabs, Jun 1, 2026</a> · <a href="https://techcrunch.com/2026/01/01/openai-bets-big-on-audio-as-silicon-valley-declares-war-on-screens/">TechCrunch: OpenAI bets big on audio</a></p>
+    <div class="brands">
+      <div class="brands-head">
+        <h3>Poland’s biggest brands already talk to their customers</h3>
+        <p>Both run on ElevenLabs, the company founded by Mati Staniszewski and Piotr Dąbkowski.</p>
+      </div>
+      <div class="brand">
+        <p class="name">LOT</p>
+        <p class="state">Announced · June 2026</p>
+        <p>ElevenAgents voice agents will handle inbound calls: flight information, booking changes and ticket questions. When needed, they hand the conversation to a human agent with full context.</p>
+        <p class="src"><a href="https://elevenlabs.io/blog/lot-polish-airlines-announcement">ElevenLabs, Jun 1, 2026</a></p>
+      </div>
+      <div class="brand">
+        <p class="name">Allegro</p>
+        <p class="state">Rolling out · September 2026</p>
+        <p>An ElevenAgents voice agent is coming to three delivery hotlines: Allegro Delivery, Allegro One and One Box. It answers frequent parcel questions right away and passes harder cases to a consultant with a summary of the call.</p>
+        <p class="src"><a href="https://elevenlabs.io/blog/allegro">ElevenLabs, Sep 7, 2026</a></p>
       </div>
     </div>
   </div>
@@ -129,7 +139,6 @@
   <div class="wrap">
     <div class="head">
       <div>
-        <p class="kick">How it works</p>
         <h2>Voice expresses intent. The screen shows the answer.</h2>
       </div>
       <img class="evo-pic" src="../assets/talk-see.webp" width="720" height="328" alt="A phone with a scrolling list turns into a voice conversation, then into a screen showing a matching product">
@@ -150,7 +159,11 @@
           </div>
           <div>
             <h3>Agentic app</h3>
-            <ol class="dots ai"><li><span>1</span>Say</li><li><span>2</span>See</li><li><span>3</span>Confirm</li></ol>
+            <ol class="flow">
+              <li><span>1</span><b>Say</b><p>“I’m looking for waterproof trail running shoes. Under&nbsp;$120.”</p></li>
+              <li><span>2</span><b>See</b><p>Three matching models on screen, already in your size.</p></li>
+              <li><span>3</span><b>Confirm</b><p>One tap and the order is on its way.</p></li>
+            </ol>
           </div>
         </div>
         <p class="big">75% fewer steps</p>
@@ -179,10 +192,10 @@
   <div class="wrap">
     <div class="head">
       <div>
-        <p class="kick">Under the hood</p>
         <h2>Voice is just the beginning</h2>
+        <p class="lead">ElevenLabs provides the voice and the conversation. Peak11 connects them to your systems to create one customer experience.</p>
       </div>
-      <p class="lead">An AI agent doesn’t only advise. It completes the purchase. To do that, it has to be connected to the brand’s whole system, and customers have to trust it.</p>
+      <img class="agent-pic" src="../assets/agent-buy.webp" width="720" height="264" alt="An AI agent, a shopping cart and a confirmed order">
     </div>
     <div class="split" style="margin-top:0">
       <div>
@@ -193,7 +206,6 @@
           <div class="l">Product catalog</div><div class="r">Payments</div>
           <div class="l">Customer data</div><div class="r">Security and consent</div>
         </div>
-        <img class="agent-pic" src="../assets/agent-buy.webp" width="720" height="264" alt="An AI agent, a shopping cart and a confirmed order">
       </div>
       <div>
         <h3>No trust, no conversion</h3>
@@ -212,7 +224,6 @@
 
 <section class="dark band" id="workshops">
   <div class="wrap">
-    <p class="kick">VUI workshops</p>
     <h2>Redesign one purchase journey with us</h2>
     <p class="quote">“Don’t add AI to your customer journey. Redesign your customer journey around AI.”<span>For marketing, e-commerce, CX and product teams.</span></p>
     <div class="cols">
